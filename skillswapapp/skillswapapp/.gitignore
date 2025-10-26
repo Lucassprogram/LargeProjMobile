@@ -1,0 +1,36 @@
+﻿# OS artifacts
+.DS_Store
+Thumbs.db
+
+# IDE metadata
+.idea/
+*.iml
+.vscode/
+
+# Flutter & Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+**/build/
+**/doc/api/
+
+# Generated outputs
+coverage/
+app.*.map.json
+app.*.symbols
+
+# Android build artifacts
+android/app/debug/
+android/app/profile/
+android/app/release/
+*.jks
+*.keystore
+
+# iOS/macOS generated sources
+ios/Flutter/.last_build_id
+ios/Runner/GeneratedPluginRegistrant.*
+macos/Runner/GeneratedPluginRegistrant.*
